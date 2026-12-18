@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #F9F8F6;
+  --color-canvas-warm: #F7F7F5;
+  --color-surface-card: #FFFFFF;
+  --color-surface-subtle: #F1F1EF;
+  --color-border-hairline: #E5E5E0;
+  --color-border-subtle: #E4E4E0;
+  --color-ink-primary: #1A1A1A;
+  --color-ink-secondary: #6E6D6A;
+  --color-deep-teal: #135E5B;
+  --color-deep-teal-container: #E9F3F1;
+  --color-on-deep-teal-container: #00201F;
+  --color-warm-bronze: #9A6B32;
+  --color-warm-bronze-container: #FFEEDF;
+  --color-on-warm-bronze-container: #2B1700;
+  --color-slate-muted: #9CA3AF;
+  --color-trend-up: #15803D;
+  --color-trend-up-container: #DCFCE7;
+  --color-on-trend-up-container: #14532D;
+  --color-trend-down: #B91C1C;
+  --color-trend-down-container: #FEE2E2;
+  --color-on-trend-down-container: #7F1D1D;
+  --color-danger: #BA1A1A;
+
+  --font-display: "Newsreader", Georgia, serif;
+  --font-headline: "Newsreader", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.dark-theme {
+  --color-alabaster: #111315;
+  --color-canvas-warm: #141619;
+  --color-surface-card: #1A1C20;
+  --color-surface-subtle: #23262B;
+  --color-border-hairline: #2B2E34;
+  --color-border-subtle: #2A2D33;
+  --color-ink-primary: #F3F2EE;
+  --color-ink-secondary: #A1A09A;
+  --color-deep-teal: #2A8C88;
+  --color-deep-teal-container: #132C2B;
+  --color-on-deep-teal-container: #AEE4E1;
+  --color-warm-bronze: #C69353;
+  --color-warm-bronze-container: #2D2216;
+  --color-on-warm-bronze-container: #F5D5AE;
+  --color-trend-up-container: #143321;
+  --color-on-trend-up-container: #86EFAC;
+  --color-trend-down-container: #381818;
+  --color-on-trend-down-container: #FCA5A5;
+}
+
+.scrollbar-calm {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(110, 109, 106, 0.25) transparent;
+}
